@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Oleo+Script:wght@400;700&family=Playwrite+AU+SA:wght@100..400&display=swap');   
+
+h1 {
+    font-family: "Lucida Handwriting", cursive;
+    color:red;
+    text-align: center;
+} 
+
+.card {
+    font-family: "Oleo Script";
+    color: rgb(0, 0, 0);
+
+}
+
+header {
+    position: sticky;
+    background-color: #ff0505;
+    padding: 35px;
+}
+
+footer {
+    margin-top: 20x;
+    padding: 15px;
+    background-color: #000000;
+    color: rgb(255, 0, 0);
+    text-align: center;
+}
+
+.grid_grupos {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 30px;
+    padding: 20px;
+    padding-right: 20px;
+    margin-bottom: 80px;
+}
+
+.grupo {
+    display: grid;
+    font-family: "Lucida Handwriting", cursive;
+    font-size: 18px;
+    text-align: center;
+    text-shadow: #000000 1px -1px, #000000 -1px 1px, #000000 1px -1px, #000000 -1px -1px;
+    background-color: #ff0000;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.grupo img {
+    height: 270px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+body {
+    background-color: #f88080;
+}
+
+.títulos {
+    font-family: "Arial", sans-serif;
+    color: rgb(255, 255, 255);   
+} 
+
+.fundo {
+    padding: 4%;
+    font-size: 20px;
+    margin: 65px;
+    background-color: red;
+    border-radius: 10px;
+    
+}
+
+.subtitulos {
+    font-family: "Lucida Handwriting", cursive;
+    text-align: center;
+}
